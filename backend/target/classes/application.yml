@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: store
+  datasource:
+    url: jdbc:postgresql://postgres:5432/store
+    username: store
+    password: store
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+  data:
+    mongodb:
+      uri: mongodb://mongo:27017/auditdb
+
+server:
+  port: 8080
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+logging:
+  level:
+    org.springdoc: DEBUG
+    io.swagger.v3: DEBUG
